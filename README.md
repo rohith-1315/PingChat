@@ -41,8 +41,6 @@ A real-time chat application built with React.js and Node.js, featuring instant 
 | ![Login](https://github.com/user-attachments/assets/0cc307ff-e6c2-4b79-a35f-4dbe8e3e8dd8) | ![Chat](https://github.com/user-attachments/assets/10531e68-355e-45a8-a4c9-9dc20f7c7cc2) | ![Contacts](https://github.com/user-attachments/assets/4830e209-0613-4389-a981-c222934a84a8) |
 | ![Register](https://github.com/user-attachments/assets/7323b3d5-f8c6-4d8f-8220-c59a72b8fdc8) | ![Emoji Picker](https://github.com/user-attachments/assets/9003c635-0fb0-46bb-adba-161d94c98afd) | |
 
-
-
 ## 🛠️ Installation & Setup
 
 ### Prerequisites
@@ -52,7 +50,7 @@ A real-time chat application built with React.js and Node.js, featuring instant 
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/sudarshanred05/Ping-Chat.git
+git clone https://github.com/rohith-1315/PingChat.git
 cd Ping-Chat
 ```
 
@@ -161,28 +159,3 @@ Ping-Chat/
 └── README.md
 ```
 
-## 🤝 Contributing
-
-1. Fork the project
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-
-
-## 👨‍💻 Author
-
-**Sudarshan Reddy**
-- GitHub: [@sudarshanred05](https://github.com/sudarshanred05)
-
-## 🙏 Acknowledgments
-
-- Socket.IO for real-time communication
-- MongoDB for database
-- Cloudinary for image storage
-- React community for amazing tools and libraries
-
----
-
-⭐ Star this repo if you find it helpful!
